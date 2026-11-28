@@ -1777,7 +1777,7 @@
                 "variant_type": "Series 1"
             },
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Giants",
                 "type": "LightCore",
@@ -2459,7 +2459,7 @@
         "name": "Roller Brawl",
         "variants": [
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Swap Force",
                 "type": "Core Skylanders",
@@ -2663,7 +2663,7 @@
         "name": "Battle Hammer",
         "variants": [
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Swap Force",
                 "type": "Magic Items",
