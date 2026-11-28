@@ -192,7 +192,7 @@
                 "variant_type": "Glow-in-the-Dark"
             },
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Swap Force",
                 "type": "Series 3",
@@ -1126,7 +1126,7 @@
         "name": "Whirlwind",
         "variants": [
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Spyro’s Adventure",
                 "type": "Core Skylanders",
@@ -1397,10 +1397,10 @@
         ]
     },
     {
-        "name": "Time Twister",
+        "name": "Time Twister Hourglass",
         "variants": [
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Spyro’s Adventure",
                 "type": "Magic Items",
@@ -2606,7 +2606,7 @@
         "name": "Zoo Lou",
         "variants": [
             {
-                "owned": false,
+                "owned": true,
                 "rating": false,
                 "serie": "Skylanders Swap Force",
                 "type": "Core Skylanders",
