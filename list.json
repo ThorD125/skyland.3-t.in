@@ -2582,8 +2582,8 @@
                 "variant_type": "LightCore"
             },
             {
-                "owned": false,
-                "rating": false,
+                "owned": true,
+                "rating": 7,
                 "serie": "Skylanders Swap Force",
                 "type": "In-Game Variant",
                 "variant_type": "Enchanted LightCore"
