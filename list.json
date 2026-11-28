@@ -2900,8 +2900,8 @@
         "name": "Krypt King",
         "variants": [
             {
-                "owned": false,
-                "rating": false,
+                "owned": true,
+                "rating": 8,
                 "serie": "Skylanders Trap Team",
                 "type": "Trap Masters",
                 "variant_type": "Unknown"
